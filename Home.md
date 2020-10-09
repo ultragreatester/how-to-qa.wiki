@@ -1,9 +1,2 @@
-### Навигация
+QA-инженер – это специалист по функциональному тестированию программного обеспечения на этапе разработки. На практике иногда ошибочно считают, что QA-инженер и тестировщик ПО — это одно и то же. На самом деле, тестировщик программного обеспечения занимается тестировкой уже готового ПО, а QA-инженер работает над формированием процессов тестирования на этапе разработки, которые в результате обеспечат повышение качества ПО.
 
-* [Books](https://github.com/ultragreatester/how-to-qa/wiki/Books)
-* [Courses](https://github.com/ultragreatester/how-to-qa/wiki/Courses)
-* [Blogs](https://github.com/ultragreatester/how-to-qa/wiki/Blogs)
-* [Videos](https://github.com/ultragreatester/how-to-qa/wiki/Videos)
-* [Articles](https://github.com/ultragreatester/how-to-qa/wiki/Articles)
-* [QA Tools](https://github.com/ultragreatester/how-to-qa/wiki/Tools)
-* [QA groups and channels in Telegram](https://github.com/ultragreatester/how-to-qa/wiki/QA-groups-and-channels-in-Telegram)
