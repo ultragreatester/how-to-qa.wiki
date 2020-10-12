@@ -1,4 +1,4 @@
-### Хабр:
+### Habr:
 [Тестирование. Фундаментальная теория](https://habrahabr.ru/post/279535/)  
 [Вопросы про тестирование с собеседований](https://habrahabr.ru/post/257529/)  
 [Charles: незаменимый тул в арсенале QA-инженера]( https://habrahabr.ru/company/redmadrobot/blog/269109/)  
@@ -10,3 +10,6 @@
 [UI controls на русском. Список терминов для фронта](https://habr.com/ru/post/223929/)  
 [Как стать тестировщиком или каких знаний мы ждём от джуниора](https://habr.com/en/company/rambler-co/blog/303254/)  
 [Инструменты тестировщика](https://habr.com/ru/company/jugru/blog/358442/)
+
+### Не хабр:
+[Где начинающим тестировщикам получать опыт?](https://okiseleva.blogspot.com/2014/08/blog-post_12.html)
