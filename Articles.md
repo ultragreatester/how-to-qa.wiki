@@ -10,6 +10,7 @@
 [UI controls на русском. Список терминов для фронта](https://habr.com/ru/post/223929/)  
 [Как стать тестировщиком или каких знаний мы ждём от джуниора](https://habr.com/en/company/rambler-co/blog/303254/)  
 [Инструменты тестировщика](https://habr.com/ru/company/jugru/blog/358442/)
+[Нагрузочное тестирование Web-систем. Как к нему подготовиться](https://habr.com/ru/post/332862/)
 
 ### Не хабр:
 [Где начинающим тестировщикам получать опыт?](https://okiseleva.blogspot.com/2014/08/blog-post_12.html)
