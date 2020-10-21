@@ -8,6 +8,7 @@
 
 ### Бесплатные  
 [Udacity - "Software Testing"](https://classroom.udacity.com/courses/cs258)  
+[JavaRush](https://javarush.ru/)
 
 ## Для начинающего автотестера: 
 
