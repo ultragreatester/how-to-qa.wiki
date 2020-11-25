@@ -7,4 +7,4 @@
 * [Статьи](https://github.com/ultragreatester/how-to-qa/wiki/Articles)
 * [QA Инструментарий](https://github.com/ultragreatester/how-to-qa/wiki/Tools)
 * [QA группы и каналы в Telegram](https://github.com/ultragreatester/how-to-qa/wiki/QA-groups-and-channels-in-Telegram)
-* [Самые частозадаваемые вопросы и ответы на них](https://github.com/ultragreatester/how-to-qa/wiki/F.A.Q.)
+* [Самые частозадаваемые вопросы и ответы на них](https://github.com/ultragreatester/how-to-qa/wiki/F.A.Q)
